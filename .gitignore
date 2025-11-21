@@ -1,0 +1,19 @@
+# Ignore the heavy virtual environment
+venv/
+.env
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore the massive Build/EXE folders
+build/
+dist/
+*.spec
+
+# Ignore local text files with your personal testing
+input.txt
+
+# Ignore User Interface cache
+.idea/
+.vscode/
